@@ -1,0 +1,38 @@
+CREATE SCHEMA lookup;
+GO
+
+CREATE SCHEMA org;
+GO
+
+CREATE SCHEMA hr;
+GO
+
+CREATE SCHEMA attendance;
+GO
+
+CREATE SCHEMA leave;
+GO
+
+CREATE SCHEMA payroll;
+GO
+
+CREATE SCHEMA recruitment;
+GO
+
+CREATE SCHEMA performance;
+GO
+
+CREATE SCHEMA security;
+GO
+
+CREATE SCHEMA integration;
+GO
+
+CREATE SCHEMA reporting;
+GO
+
+CREATE SCHEMA audit;
+GO
+
+CREATE SCHEMA config;
+GO
