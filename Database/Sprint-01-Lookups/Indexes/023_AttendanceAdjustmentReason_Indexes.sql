@@ -1,0 +1,11 @@
+CREATE NONCLUSTERED INDEX IX_AttendanceAdjustmentReason_Name
+ON lookup.AttendanceAdjustmentReason(AdjustmentReasonName);
+GO
+
+CREATE NONCLUSTERED INDEX IX_AttendanceAdjustmentReason_IsActive
+ON lookup.AttendanceAdjustmentReason(IsActive);
+GO
+
+CREATE NONCLUSTERED INDEX IX_AttendanceAdjustmentReason_DisplayOrder
+ON lookup.AttendanceAdjustmentReason(DisplayOrder);
+GO
